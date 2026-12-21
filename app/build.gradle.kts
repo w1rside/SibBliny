@@ -34,7 +34,7 @@ kotlin {
 
 dependencies {
     implementation(platform(
-        "androidx.compose:compose-bom:2026.09.00"
+        "androidx.compose:compose-bom:2024.09.00"
     ))
 
     implementation("androidx.core:core-ktx:1.17.0")
